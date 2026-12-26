@@ -1,1 +1,27 @@
 # skills
+
+## planeador-de-viagens
+
+Planeia, revê e acompanha viagens, em português de Portugal. Serve para uma pergunta solta, uma escapadinha, uma viagem longa ou uma urgência a meio do caminho.
+
+- Pesquisa preços e horários nas fontes oficiais, com a data em que foram vistos.
+- Monta o roteiro por dia, com horas, caminhos e um limite de esforço.
+- Cria um site da viagem num só ficheiro: itinerário com mapa, orçamento, reservas e listas.
+- Trata de voos cancelados, malas perdidas e mudanças de datas.
+- Pode fazer um vídeo do percurso visto de cima.
+
+### Usar
+
+1. Descarrega a pasta `planeador-de-viagens`.
+2. Preenche `references/perfil.md` com os dados de quem viaja.
+3. Comprime a pasta num `.zip` e junta-a às tuas skills, ou copia-a para `~/.claude/skills/`.
+
+O perfil é pessoal. Não o ponhas num repositório público depois de o preencheres.
+
+### Requisitos
+
+O site precisa só de Python 3. O teste do site precisa do Playwright. As imagens do mapa precisam do Pillow e do NumPy. O vídeo precisa também do OpenCV e do ffmpeg.
+
+### Licenças incluídas
+
+A letra Inter e os ícones Lucide têm a licença em `assets/`.
