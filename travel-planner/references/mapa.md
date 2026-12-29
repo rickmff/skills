@@ -20,7 +20,7 @@ Vai em `mapa`, no ficheiro da viagem.
 |---|---|
 | `fundos` | Imagens da zona mais larga para a mais pequena, cada uma com a versão escura em `escuro`. `oeste` e `norte` são o canto de cima à esquerda, em graus. `escala` são metros de EPSG:3857 por píxel |
 | `lugares` | Nome curto, longitude, latitude. Todos os sítios do catálogo, os hotéis e os aeroportos. |
-| `nomes` | Bairros e cidades escritos no mapa: nome, longitude, latitude, escala mínima e máxima em que aparecem |
+| `nomes` | Bairros e cidades escritos no mapa: nome, longitude, latitude, escala mínima e máxima em que aparecem. Esconde-se quando uma paragem do dia tem o mesmo nome |
 | `rotas` | Biblioteca de caminhos, com a chave `de\|para\|modo`. Serve nos dois sentidos |
 
 Numa rota: `m` são os minutos porta a porta, `c` é o texto depois do tempo, `n` são os metros a pé até à paragem e depois dela, e `p` é o desenho, em longitude e latitude vezes 100 000. Os modos são `voo`, `carro`, `metro`, `comboio`, `autocarro`, `pe`, `bicicleta` e `barco`. Um voo não precisa de desenho: faz um arco.

@@ -5,11 +5,10 @@ A ordem vem do que acontece se falhar. Marca cada tema: Tratado, Falta, Não se 
 ## Bloqueia a viagem ou põe alguém em risco
 - Documentos: validade, visto ou autorização, menores, escalas
 - Avisos oficiais e saúde: vacinas, medicamentos permitidos, alergias
-- Animais: quem cuida deles e quem fica de reserva
 - Voos: nomes iguais aos documentos, tempo de ligação, regresso
 - Check-in: quando abre e fecha, e a hora de fecho da porta
 - Dormida garantida em todas as noites
-- Seguro e acesso a cuidados de saúde
+- Seguro e acesso a cuidados de saúde: o que os cartões já cobrem e o que falta
 - Dois meios de pagamento separados
 - Contactos de emergência e cópias dos documentos, acessíveis sem internet
 
@@ -31,9 +30,10 @@ A ordem vem do que acontece se falhar. Marca cada tema: Tratado, Falta, Não se 
 ## Conforto
 - Ritmo: esforço de cada dia dentro do limite, folga e tempo livre
 - Restaurantes e reservas
-- Transporte local e bilhetes no telemóvel
-- Internet: roaming ou eSIM. Mapas e bilhetes guardados sem rede
-- Mala e bateria. Adaptador: vê o tipo de tomada mesmo dentro da UE (Itália, Irlanda, Malta e Chipre têm tomadas próprias). Leva uma muda de roupa e a medicação na cabine
+- Dicas do país: cartão de transporte, internet e apps. Ver `dicas-do-pais.md`
+- Mapas e bilhetes guardados sem rede
+- Gadgets carregados e regras de baterias e drone. Ver `gadgets.md`
+- Mala. Adaptador: vê o tipo de tomada mesmo dentro da UE (Itália, Irlanda, Malta e Chipre têm tomadas próprias). Leva uma muda de roupa e a medicação na cabine
 - Passes e descontos
 - Frases úteis e gorjetas
 - Compras, fotografia e aniversários

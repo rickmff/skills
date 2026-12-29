@@ -14,8 +14,8 @@ Nunca edites o HTML à mão. Muda o JSON e gera outra vez.
 **Ordem da página, sempre igual**
 1. Título, sozinho.
 2. Viagem: dias que faltam, datas, quem vai e noites.
-3. Orçamento, que abre para os detalhes.
-4. Itinerário: separadores dos dias com o tempo, mapa à esquerda, passos à direita, esforço e "Bom saber" por baixo.
+3. Orçamento, que abre para os detalhes: total e, só quando há gastos, a barra com Gasto, Falta e Hoje numa linha, sem caixas. Nunca o mesmo valor duas vezes: Hoje esconde-se se for igual ao Gasto.
+4. Itinerário: separadores dos dias com o tempo, mapa à esquerda, passos à direita. Por baixo, a toda a largura, o esforço e depois "Bom saber".
 5. Sugestões: Restaurantes e Lugares.
 6. Preparar: Reservar e Não esquecer.
 
@@ -34,6 +34,7 @@ Nunca edites o HTML à mão. Muda o JSON e gera outra vez.
 - A linha "A seguir".
 - Letras grandes.
 - Avisos sobre a média de 10 anos.
+- Linhas a separar as categorias do orçamento e caixas de Gasto, Falta e Hoje.
 - Janelas por cima da página.
 - Edição do itinerário na página.
 - No orçamento, os tipos Económico, Central e Prudente, a margem e as linhas "Fora do total", "valor certo e estimativa" e "por pessoa e por dia". O valor de cada um já está no topo do cartão. Diz o resto na conversa, quando deres o total.

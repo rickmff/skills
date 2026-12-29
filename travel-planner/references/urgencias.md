@@ -4,7 +4,7 @@ Dá primeiro os 3 a 5 passos que se fazem agora, pela ordem certa, em frases cur
 
 **Perigo para alguém:** na União Europeia liga 112. Fora dela, confirma o número local. Isto vem antes de tudo o resto.
 
-**Em todos os casos:** guardar provas (mensagens, fotografias, recibos), não aceitar por escrito algo que feche outras opções, e avisar quem cuida dos animais se o regresso mudar.
+**Em todos os casos:** guardar provas (mensagens, fotografias, recibos), não aceitar por escrito algo que feche outras opções.
 
 Os direitos mudam. Confirma na fonte oficial antes de dares valores ou prazos. Os que estão aqui foram vistos a 26 de dezembro de 2026.
 
@@ -13,7 +13,7 @@ Os direitos mudam. Confirma na fonte oficial antes de dares valores ou prazos. O
 2. Um fica na app, o outro na fila do balcão. Leva já um voo alternativo escolhido, também de aeroportos vizinhos.
 3. Pede por escrito o motivo do cancelamento.
 4. Pede refeições, e hotel com transporte se o novo voo for noutro dia. Pergunta sempre antes de reservares por tua conta. Se recusarem ou não responderem, guarda prova disso, paga o razoável e guarda a fatura detalhada.
-5. Malas já entregues: pergunta onde se levantam. Avisa hotel, transfer e quem cuida dos animais. Muitos hotéis cancelam a reserva toda quando não apareces.
+5. Malas já entregues: pergunta onde se levantam. Avisa o hotel e o transfer. Muitos hotéis cancelam a reserva toda quando não apareces.
 
 Dá também uma frase pronta para o balcão, em inglês ou na língua local: *Our flight was cancelled. We want re-routing at the earliest opportunity, not a refund. We also need hotel, transport and meals. Please give us the reason in writing.*
 
@@ -50,4 +50,4 @@ Bilhetes separados: a segunda companhia não tem de te esperar. Vê primeiro se 
 1. Liga ao hotel e à plataforma, e pede alojamento equivalente. 2. Fotografa o problema. 3. Se é tarde, garante primeiro uma cama para esta noite. 4. Guarda a diferença de preço. 5. Não canceles tu a reserva: perdes força na reclamação.
 
 ## Partida nas próximas 48 horas
-Só isto: documentos na mão, check-in feito, hora de sair de casa, mala dentro das medidas, medicação, dormida da primeira noite, animais entregues, dois meios de pagamento, bilhetes guardados sem internet. O resto resolve-se lá.
+Só isto: documentos na mão, check-in feito, hora de sair de casa, mala dentro das medidas, medicação, dormida da primeira noite, dois meios de pagamento, bilhetes guardados sem internet. O resto resolve-se lá.

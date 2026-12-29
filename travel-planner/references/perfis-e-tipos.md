@@ -18,7 +18,7 @@ Cada bloco começa com o nome a negrito. Usa só os que se aplicam. Cada um diz 
 
 **Alergia ou dieta** — Cartão na língua local. Confirma com o restaurante, não pelo menu. Hospital perto e medicação de emergência na cabine, se a pessoa a usa.
 
-**Animal que viaja** — Identificação, vacinas, documento e prazos do país. Regras da companhia. Alojamento que o aceita por escrito. Para os gatos, deixá-los em casa costuma ser melhor: ver `gatos.md`.
+**Animal que viaja** — Identificação, vacinas, documento e prazos do país. Regras da companhia. Alojamento que o aceita por escrito.
 
 **Grupo ou orçamentos diferentes** — Quem decide, quem paga e até quando se desiste. Mostra o custo por pessoa e o que cada um pode saltar. Calcula já quanto sobe para os outros se alguém sair.
 
@@ -42,4 +42,4 @@ Cada bloco começa com o nome a negrito. Usa só os que se aplicam. Cada um diz 
 
 **Neve, praia ou parque temático** — Época, aluguer, bandeira ou alertas, alturas mínimas, calendário do parque e obras nas atrações.
 
-**Última hora (menos de 7 dias)** — Só o que tem vaga confirmada agora. Documentos e animais primeiro. Tarifas sem reembolso com cuidado. Dispensa mapas e sites até haver voo e cama.
+**Última hora (menos de 7 dias)** — Só o que tem vaga confirmada agora. Documentos primeiro. Tarifas sem reembolso com cuidado. Dispensa mapas e sites até haver voo e cama.

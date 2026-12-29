@@ -59,6 +59,27 @@ SOMAS = """() => { const f = [], D = JSON.parse(document.getElementById('itinera
   if (/NaN|Infinity|undefined/.test(document.querySelector('main').innerText)) f.push('há uma conta sem resultado na página');
   return f; }"""
 
+# com o rato por cima, o texto de cada botão tem de continuar a ler-se: um de cada tipo, no claro e no escuro
+def prova_rato(pg):
+    f = []; CTX = {"itinerário": "#mapa .dia:not([hidden]) .lk a", "restaurantes": ".rst .lk a", "sugestões": ".sug .lk a", "listas": ".chk .lk a", "dias": "#mapa [role=tab][aria-selected=false]", "mapa": "#mapa .anda", "gastos": ".reg button"}
+    for modo in ("dark", "light"):
+        pg.emulate_media(color_scheme=modo)
+        for q, s in CTX.items():
+            s += ":not([hidden] *)"
+            if not pg.locator(s).count(): continue
+            # abrir um passo fecha os outros: abre os acordeões onde este botão está, de fora para dentro
+            e = pg.locator(s).first
+            for _ in range(5):
+                if not e.evaluate("e => { const a = []; for (let x = e.closest('.dobra'); x; x = x.parentElement.closest('.dobra')) a.unshift(x.parentElement); const f = a.find(x => x.firstElementChild.getAttribute('aria-expanded') === 'false'); if (f) f.firstElementChild.click(); return !!f; }"): break
+                pg.wait_for_timeout(800)
+            try: e.hover(timeout=4000)
+            except Exception as x: f.append(f"não consegui pôr o rato num botão de {q}: {str(x).splitlines()[0][:80]}"); continue
+            pg.wait_for_timeout(500)
+            c = e.evaluate("""e => { const P = s => { const m = s.match(/[\\d.]+/g).map(Number), k = s.startsWith('color(') ? 255 : 1; return [m[0] * k, m[1] * k, m[2] * k, m[3] ?? 1]; }, p = []; for (let x = e; x; x = x.parentElement) { p.push(P(getComputedStyle(x).backgroundColor)); if (p.at(-1)[3] >= 1) break; }
+              const g = p.reverse().reduce((g, k) => g.map((v, i) => v * (1 - k[3]) + k[i] * k[3]), [128, 128, 128]), l = c => { const [a, b, d] = c.map(v => (v /= 255) <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4); return .2126 * a + .7152 * b + .0722 * d; }, t = l(P(getComputedStyle(e).color).slice(0, 3)), b = l(g); return (Math.max(t, b) + .05) / (Math.min(t, b) + .05); }""")
+            if c < 4.5: f.append(f"com o rato por cima, o botão não se lê em {q}, modo {'escuro' if modo == 'dark' else 'claro'}: contraste {c:.1f}")
+    pg.emulate_media(color_scheme="light"); pg.mouse.move(0, 0); return f
+
 # o design aprovado: a ordem da página e os tamanhos de letra não mudam
 DESENHO = """() => { const f = [], m = document.querySelector('main'), pos = s => { const e = m.querySelector(s); return e ? e.getBoundingClientRect().top + scrollY : null; }, h = t => { const e = [...m.querySelectorAll(':scope > h2')].find(x => x.textContent === t); return e ? e.getBoundingClientRect().top + scrollY : null; };
   const o = [['título', pos('h1')], ['viagem', pos('.wid.vg')], ['orçamento', pos('#worcamento')], ['itinerário', pos('#mapa')], ['Sugestões', h('Sugestões')], ['Preparar', h('Preparar')]].filter(x => x[1] !== null);
@@ -138,6 +159,7 @@ def main():
                 if not pg.locator("#" + t.get_attribute("aria-controls")).is_visible(): falhas.append(f"{nome}: separador não abre: {t.inner_text()}")
                 falhas += [f"{nome}, {t.inner_text()}: {x}" for x in pg.evaluate(JS, tel)]
             pg.screenshot(path=str(out / f"{nome}-aberto.png"), full_page=True)
+            if nome == "computador": falhas += [f"{nome}: {x}" for x in prova_rato(pg)]
             if pg.locator("#mapa").count():
                 falhas += [f"{nome}: {x}" for x in prova_mapa(pg, out / f"{nome}-mapa.png")]
             if pg.locator("#mapa").count(): falhas += [f"{nome}: {x}" for x in pg.evaluate(SOMAS)]

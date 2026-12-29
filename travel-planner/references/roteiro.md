@@ -17,11 +17,12 @@ Esforço: 7 de 9. Se chover: ...
 
 | Para os dois | Custo |
 |---|---|
-(voos, alojamento, transportes, comida, entradas, animais e outros)
+(voos, alojamento, transportes, comida, entradas e outros)
 Fora do total: ...
 
+**Dicas do país:** transporte, internet, pagamentos e seguro, uma linha cada.
 **Ficar em:** <zona> e porquê, numa linha.
-**Tratar, por esta ordem:** até 5 linhas, com prazo. Documentos e animais primeiro.
+**Tratar, por esta ordem:** até 5 linhas, com prazo. Documentos primeiro.
 **Por confirmar:** uma linha.
 <Uma pergunta. Mais, só se bloquearem.>
 ```

@@ -20,7 +20,7 @@ Transcreve notas, fotografias e capturas antes de pesquisar. Os números dela se
 - Alojamento: total da estadia, com taxas, com e sem cancelamento.
 - Entradas: quando abre a venda, o que esgota, e a alternativa grátis por perto.
 - Passes: soma os bilhetes do que vão mesmo visitar. O passe só ganha se for mais barato **e** a duração servir.
-- Comida: menu de almoço, mercado e padaria. Usa preços vistos em menus.
+- Comida: menu de almoço, mercado, padaria e pratos da terra. Usa preços vistos em menus. Se o perfil pedir bons restaurantes, procura no Guia Michelin os Bib Gourmand e as estrelas, e confirma preço e dias no site do restaurante.
 - Parques temáticos: calendário de preços, benefícios do hotel oficial, custo das filas rápidas.
 
 ## 4. Contas que a pessoa não faz sozinha
