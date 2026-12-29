@@ -1,6 +1,6 @@
 # Gadgets
 
-Junta esta lista ao separador Mala, só com os gadgets do perfil e os que a pessoa disser. Confirma as regras do país e da companhia para as datas da viagem.
+Numa viagem curta, resume-a numa linha do roteiro. Numa completa, junta esta lista ao separador Mala, só com os gadgets do perfil e os que a pessoa disser. Confirma as regras do país e da companhia para as datas da viagem.
 
 ## Na véspera
 - Carregar tudo: telemóvel, power banks, auscultadores, óculos inteligentes, relógio, câmara, comando e baterias do drone.

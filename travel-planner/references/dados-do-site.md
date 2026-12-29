@@ -5,6 +5,8 @@ O site faz-se de um JSON. O gerador põe tudo no modelo e recusa dados errados.
     python3 scripts/gera_site.py viagem.json site.html
     python3 scripts/qa_site.py site.html --out imagens
 
+Precisa de Python 3.12 ou mais recente. Se `python3` for mais antigo, usa por exemplo `python3.13`.
+
 Nunca edites o HTML à mão. Muda o JSON e gera outra vez.
 
 ## Design aprovado

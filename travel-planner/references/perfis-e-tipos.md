@@ -42,4 +42,6 @@ Cada bloco começa com o nome a negrito. Usa só os que se aplicam. Cada um diz 
 
 **Neve, praia ou parque temático** — Época, aluguer, bandeira ou alertas, alturas mínimas, calendário do parque e obras nas atrações.
 
-**Última hora (menos de 7 dias)** — Só o que tem vaga confirmada agora. Documentos primeiro. Tarifas sem reembolso com cuidado. Dispensa mapas e sites até haver voo e cama.
+**Anime e geek** — Pergunta as séries. Procura eventos e cafés temporários nas datas exatas, e os locais reais de cada série. Agrupa lojas por bairro. Em zonas residenciais e escolas: sem barulho, sem entrar, sem fotografar casas.
+
+**Última hora (menos de 7 dias)** — Entrevista só com quem vai, documentos, o que já está pago, origem, teto de dinheiro e quando voltam. Só o que tem vaga confirmada agora. Documentos primeiro. Tarifas sem reembolso com cuidado. Dispensa mapas e sites até haver voo e cama.

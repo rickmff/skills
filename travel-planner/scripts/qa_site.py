@@ -92,6 +92,7 @@ DESENHO = """() => { const f = [], m = document.querySelector('main'), pos = s =
   return f; }"""
 
 def prova_mapa(pg, img):
+    if not pg.locator("#mapa .tela").count(): return []  # um site sem mapa tem só os passos
     f = []; ver = "([...document.querySelectorAll('#mapa .pino')].filter(e => e.style.display !== 'none').map(e => { const a = e.getBoundingClientRect(), b = document.querySelector('#mapa .tela').getBoundingClientRect(); return a.left >= b.left - 1 && a.right <= b.right + 1 && a.top >= b.top - 1 && a.bottom <= b.bottom + 1; }))"
     if pg.evaluate("[...document.querySelectorAll('#mapa .dia')].some(o => { const c = [...o.querySelectorAll('.pc svg')].map(s => getComputedStyle(s).color).slice(0, 8); return new Set(c).size !== c.length; })"): f.append("mapa: dois percursos do mesmo dia com a mesma cor")
     if pg.evaluate("[...document.querySelectorAll('#mapa .tela img')].some(i => !i.naturalWidth)"): f.append("mapa: uma imagem de fundo não abriu")

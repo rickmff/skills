@@ -138,6 +138,7 @@ def ver_passo(p, onde, d, lg, dias):
     if not str(p.get("titulo", "")).strip(): erro(f"{onde}: passo sem título: {p}")
     if p.get("icone") not in ICO: erro(f"{q}: o ícone '{p.get('icone')}' não existe em assets/lucide.json")
     if "custo" in p and not (isinstance(p["custo"], (int, float)) and p["custo"] >= 0): erro(f"{q}: 'custo' é um número, para o grupo. Grátis não leva custo")
+    if p.get("custo") and not p.get("conta"): erro(f"{q}: tem 'custo' mas falta 'conta', e o valor desaparecia do total. Usa {[c for c, _ in CONTAS] + ['fixo']}")
     if p.get("conta", "refeicoes") not in [c for c, _ in CONTAS] + ["fixo"]: erro(f"{q}: a conta '{p['conta']}' não existe no orçamento. Usa {[c for c, _ in CONTAS] + ['fixo']}")
     if "hora" in p and minutos(p["hora"]) is None: erro(f"{q}: a hora escreve-se 9h05")
     if p.get("dia") and p["dia"] not in dias: erro(f"{q}: o dia {p['dia']} não é da viagem")
@@ -224,6 +225,8 @@ def itinerario(d, moeda="€"):
     rotas = {k: v for k, v in (m.get("rotas", {}) if m else {}).items() if set(k.split("|")[:2]) <= usa}
     passos = [{k: v for k, v in p.items() if k in NA_PAGINA} for p in passos]
     for i, x in enumerate(dias):
+        for k in ("titulo", "resumo"):
+            if not str(x.get(k, "")).strip(): erro(f"itinerário, {x['data']}: falta '{k}'")
         q = dt.date.fromisoformat(x["data"])
         if m and len(x.get("vista", [])) != 4: erro(f"itinerário, {x['data']}: falta 'vista', a zona que o mapa mostra num dia vazio: [oeste, norte, leste, sul]")
         ic, mm, voz = tempo_do_dia(c, c["dias"][i], x["titulo"]) if c else ("", "", f'{DIAS[q.weekday()]} {q.day}. {x["titulo"]}.')

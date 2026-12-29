@@ -12,6 +12,8 @@ Filme vertical, a preto e branco, com imagens reais de satélite. Cada percurso 
 
 Não uses imagens do Google Maps: a licença não permite. Confirma sempre a licença e o crédito.
 
+A letra é a Inter em OTF, que não vem na skill: descarrega-a do sítio oficial (rsms.me/inter) e põe o caminho da pasta em `"letras"`.
+
 Pede cada imagem com 1080 × 840 píxeis, em EPSG:3857, lado a lado. `escala` são metros de EPSG:3857 por píxel: cerca de 950 para o voo, 14 para uma região, 4 para uma cidade, 1,6 para um parque. Uma cidade pede umas 16 imagens. Deixa margem à volta do percurso.
 
 Se a linha de comandos não chega ao site, abre as imagens no navegador da pessoa e guarda capturas de ecrã. Se também não der, diz o que falta e pede acesso.

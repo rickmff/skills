@@ -36,3 +36,7 @@
 @media(max-width:860px) and (min-height:600px) and (orientation:portrait){.bt button:nth-child(-n+2){display:none}.mg{--alto-mapa:max(34svh,230px)}.tela{position:sticky;top:8px;box-shadow:0 0 0 10px var(--card)}.mapa .passo{scroll-margin-top:calc(34svh + 24px)}}
 @media(max-width:640px){.mapa{border-radius:24px;padding:20px 20px 24px}.abas.dias{gap:4px;margin:18px -8px 18px}.abas.dias button{padding:12px 0 10px;border-radius:18px;gap:8px}.tela{margin-inline:-8px}.dc h3,.dc strong{font-size:20px}.mapa .passo{margin-inline:-10px}.mapa .passo>.cab{grid-template-columns:32px minmax(0,1fr) auto 14px;gap:0 12px;padding:8px 10px}.pm{grid-column:2/4}.mapa .passo .vl{grid-row:2}.mapa .passo .tt{font-size:17px}.mapa .passo>.dobra>.dentro{padding-inline:10px}.mapa .passo.cf>.dobra>.dentro{display:block}.mapa .passo .ft{float:left;margin:6px 14px 4px 0}.mapa .passo .lk{clear:both}.mapa .passo .sg li{overflow:hidden}.mapa .passo .sg li::before{left:0}}
 @media print{.mapa .trilho{display:none}.mg:not(.um){grid-template-rows:none}.dia[hidden]{display:block!important}}
+.abas.dias:has(button:nth-child(11)){gap:6px}
+.abas.dias:has(button:nth-child(11)) :is(.dw,.mm){flex-direction:column;align-items:center;gap:4px}
+.abas.dias:has(button:nth-child(11)) .wn{font-size:20px}
+@media(max-width:640px){.abas.dias:has(button:nth-child(11)){grid-auto-columns:56px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}.abas.dias:has(button:nth-child(11)) button{scroll-snap-align:center}}

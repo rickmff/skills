@@ -43,6 +43,9 @@ Bilhetes separados: a segunda companhia não tem de te esperar. Vê primeiro se 
 ## Cartão bloqueado ou carteira roubada
 1. Bloqueia os cartões na app do banco. 2. Usa o segundo meio de pagamento. 3. Contesta os movimentos. 4. Participação na polícia. 5. Sem outro meio: pagamento no telemóvel, ou alguém de casa que pague o hotel diretamente.
 
+## Telemóvel perdido ou roubado
+1. Localiza-o e bloqueia-o noutro aparelho. 2. Pede ao banco que bloqueie a app e os cartões. 3. Pede à operadora que bloqueie o SIM. 4. Entra no e-mail com os códigos de recuperação e muda a palavra-passe. 5. Participação na polícia, com o IMEI se o tiveres, e cópia para o seguro. Sem códigos de recuperação: trata primeiro do banco e da operadora por chamada. Desconfia de quem diz que o encontrou e pede um código. Sai das tuas contas no aparelho emprestado.
+
 ## Greve, tempestade ou aviso oficial
 1. Confirma no site da companhia ou do operador, não nas notícias. 2. Não canceles por iniciativa própria antes de a companhia o fazer: podes perder o reembolso. 3. Pergunta por mudança gratuita. 4. Segue as autoridades locais. 5. Vê o que o seguro cobre: avisos já conhecidos quando o compraste costumam ficar de fora.
 

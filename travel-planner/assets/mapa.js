@@ -40,7 +40,7 @@ g.forEach(h=>{const a=h.m.find(j=>ps.includes(dia.pl[j].k)),i=h.m[0],l=dia.pl[i]
 nomes.forEach(n=>{const x=px(n.x),y=py(n.y),on=v.s>=n.a&&v.s<=n.b&&!dia.pl.some(l=>l.n===n.e.textContent);if(!on){n.e.style.display='none';return}n.e.style.display='';if(!n.l)n.l=n.e.offsetWidth;const c=[x-n.l/2,y-10,x+n.l/2,y+10];if(c[0]<6||c[1]<6||c[2]>w-6||c[3]>ht-6||bate(c,oc)){n.e.style.display='none';return}oc.push(c);n.e.style.transform=`translate(${c[0]}px,${c[1]}px)`})};
 const pede=()=>{if(!pede.q)pede.q=requestAnimationFrame(()=>{pede.q=0;pinta()})};
 // câmara: afasta, desloca e aproxima
-const cabe=(c,m)=>{const a=Math.min(m||64,w*.13),d=36,b=ht<340?64:28,lw=Math.max(80,w-2*a-d),lh=Math.max(80,ht-2*a-b),s=lim(Math.max((c.x1-c.x0)/lw,(c.y1-c.y0)/lh),1.5,9000);return{x:(c.x0+c.x1)/2+d/2*s,y:(c.y0+c.y1)/2-b/2*s,s}};
+const cabe=(c,m)=>{const a=Math.min(m||64,w*.13),d=36,b=ht<340?64:28,lw=Math.max(80,w-2*a-d),lh=Math.max(80,ht-2*a-b),s=lim(Math.max((c.x1-c.x0)/lw,(c.y1-c.y0)/lh),1.5,120000);return{x:(c.x0+c.x1)/2+d/2*s,y:(c.y0+c.y1)/2-b/2*s,s}};
 const voa=(b,fim,meio)=>{cancelAnimationFrame(quadroM);quadroM=0;if(calmo||!w){Object.assign(v,b);feito=1;pinta();fim&&fim();return}const a={...v},r=1.42,wa=a.s*w,wb=b.s*w,dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);let S,f;
 if(d<wa*1e-3){S=Math.abs(Math.log(wb/wa))/r;f=u=>({x:a.x+dx*u,y:a.y+dy*u,s:a.s*Math.pow(b.s/a.s,u)})}else{const r2=r*r,d2=d*d,b0=(wb*wb-wa*wa+r2*r2*d2)/(2*wa*r2*d),b1=(wb*wb-wa*wa-r2*r2*d2)/(2*wb*r2*d),r0=Math.log(Math.sqrt(b0*b0+1)-b0),r1=Math.log(Math.sqrt(b1*b1+1)-b1);S=(r1-r0)/r;f=u=>{const c=Math.cosh(r0),k=wa/(r2*d)*(c*Math.tanh(r*u*S+r0)-Math.sinh(r0));return{x:a.x+k*dx,y:a.y+k*dy,s:wa*c/Math.cosh(r*u*S+r0)/w}}}
 const T=lim(S*480,450,1700),t0=performance.now(),passo=t=>{const u=Math.min(1,(t-t0)/T),k=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;Object.assign(v,f(k));if(meio)meio(t-t0,T);if(u<1)quadroM=requestAnimationFrame(passo);else{Object.assign(v,b);quadroM=0;pinta();fim&&fim();return}pinta()};quadroM=requestAnimationFrame(passo)};
@@ -65,7 +65,7 @@ const olhar=r=>{const b=r.querySelector('.cab'),l=dele(r),dentro=()=>olha(l.leng
 $('.dia .passo',MP).forEach(prende);
 const liga=m=>passos().forEach(r=>r.classList.toggle('liga',m.includes(r.dataset.l)));
 // mexer no mapa: arrastar, dois dedos, Ctrl com a roda e botões
-const zoom=(k,x=w/2,y=ht/2)=>{const s=lim(v.s*k,1.2,9000),a=v.x+(x-w/2)*v.s,b=v.y-(y-ht/2)*v.s;return{x:a-(x-w/2)*s,y:b+(y-ht/2)*s,s}};
+const zoom=(k,x=w/2,y=ht/2)=>{const s=lim(v.s*k,1.2,120000),a=v.x+(x-w/2)*v.s,b=v.y-(y-ht/2)*v.s;return{x:a-(x-w/2)*s,y:b+(y-ht/2)*s,s}};
 const[mais,menos,tudo]=$('.bt button',MP);mais.onclick=()=>{para();voa(zoom(.5))};menos.onclick=()=>{para();voa(zoom(2))};tudo.onclick=()=>{para();inteiro()};
 tela.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();para();cancelAnimationFrame(quadroM);quadroM=0;const r=tela.getBoundingClientRect();Object.assign(v,zoom(Math.exp(lim(e.deltaY,-40,40)*.012),e.clientX-r.left,e.clientY-r.top));pede()},{passive:false});
 tela.ondblclick=e=>{if(e.target.closest('button,a'))return;const r=tela.getBoundingClientRect();voa(zoom(.4,e.clientX-r.left,e.clientY-r.top))};

@@ -4,13 +4,15 @@ A ordem vem do que acontece se falhar. Marca cada tema: Tratado, Falta, Não se 
 
 ## Bloqueia a viagem ou põe alguém em risco
 - Documentos: validade, visto ou autorização, menores, escalas
-- Avisos oficiais e saúde: vacinas, medicamentos permitidos, alergias
+- Avisos oficiais e saúde: vacinas, medicamentos permitidos, alergias. Fora da Europa, consulta do viajante 1 a 2 meses antes
 - Voos: nomes iguais aos documentos, tempo de ligação, regresso
 - Check-in: quando abre e fecha, e a hora de fecho da porta
 - Dormida garantida em todas as noites
 - Seguro e acesso a cuidados de saúde: o que os cartões já cobrem e o que falta
 - Dois meios de pagamento separados
 - Contactos de emergência e cópias dos documentos, acessíveis sem internet
+- Telemóvel: localização e apagamento remoto ligados, códigos de recuperação em papel, longe do telemóvel, e entrada no e-mail e no banco testada sem SMS
+- Alguém de casa fica com datas, moradas e contactos
 
 ## Custa dinheiro ou um dia
 - Orçamento completo, com dinheiro de bolso
@@ -22,7 +24,9 @@ A ordem vem do que acontece se falhar. Marca cada tema: Tratado, Falta, Não se 
 - Feriados, greves, obras e eventos
 - Clima e plano para chuva
 - Taxas turísticas e câmbio
-- Burlas comuns e bilhetes falsos
+- Burlas comuns e bilhetes falsos. Mensagem do hotel a pedir pagamento ou dados, mesmo dentro da plataforma: não abras a ligação, contacta a plataforma
+- Cauções de hotel e carro, e depósito ou multa por falta no restaurante: valor, cartão usado e quando é libertado. Não contam como gasto, mas têm de caber no saldo
+- Malas na chegada, na partida e em cada mudança de cidade: onde ficam, até que horas e quanto custa
 - Leis e costumes que dão multa
 - Carro: carta aceite, caução, portagens, zonas restritas
 - Casa: plantas, água, gás, janelas, correio

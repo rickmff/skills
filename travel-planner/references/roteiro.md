@@ -21,6 +21,7 @@ Esforço: 7 de 9. Se chover: ...
 Fora do total: ...
 
 **Dicas do país:** transporte, internet, pagamentos e seguro, uma linha cada.
+**Gadgets:** uma linha, com o drone: levar ou não.
 **Ficar em:** <zona> e porquê, numa linha.
 **Tratar, por esta ordem:** até 5 linhas, com prazo. Documentos primeiro.
 **Por confirmar:** uma linha.
@@ -37,6 +38,7 @@ Fora do total: ...
 - No máximo três coisas grandes por dia. Tempos porta a porta, com filas e segurança.
 - Cada dia tem um esforço e um limite: ver `ritmo.md`. Uma paragem opcional leva a palavra **(opcional)** ao lado do nome e diz o que fazer em vez dela.
 - Conta para trás a partir do voo: porta, segurança, viagem, malas, hotel.
+- Na chegada, na partida e em cada mudança de cidade, diz onde ficam as malas, até que horas e quanto custa: hotel, cacifo ou envio. Acima de 6 noites só com cabine, marca uma lavagem.
 - Cada recomendação leva o motivo numa frase curta. O que é grátis diz "grátis".
 - O que não foi visto diz **por confirmar** no próprio sítio, não só no fim.
 - O total do dia inclui tudo o que se paga nesse dia, **também voos e hotéis**. O hotel conta por inteiro no dia do check-in. Os totais dos dias, mais o dinheiro de bolso e as malas, têm de dar o total do orçamento.

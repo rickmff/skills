@@ -19,6 +19,8 @@ Transcreve notas, fotografias e capturas antes de pesquisar. Os números dela se
 - Voos: bilhete, mala, lugar e transfer. Confirma as medidas da mala na página da companhia. Vê ida e volta separadas.
 - Alojamento: total da estadia, com taxas, com e sem cancelamento.
 - Entradas: quando abre a venda, o que esgota, e a alternativa grátis por perto.
+- Vagas disputadas: dia e hora de abertura **em hora do país de quem viaja**, conta criada antes, número local ou cartão do país exigidos, nome no bilhete, limite por pessoa, e plano B. Num sorteio, guarda também o dia do resultado e o prazo para pagar. Propõe um lembrete.
+- Compara o intermediário com a compra direta e diz quem resolve uma alteração. Se a reserva se cancela sem custo, volta a ver o preço antes do prazo.
 - Passes: soma os bilhetes do que vão mesmo visitar. O passe só ganha se for mais barato **e** a duração servir.
 - Comida: menu de almoço, mercado, padaria e pratos da terra. Usa preços vistos em menus. Se o perfil pedir bons restaurantes, procura no Guia Michelin os Bib Gourmand e as estrelas, e confirma preço e dias no site do restaurante.
 - Parques temáticos: calendário de preços, benefícios do hotel oficial, custo das filas rápidas.
